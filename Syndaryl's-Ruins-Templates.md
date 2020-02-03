@@ -24,3 +24,37 @@ These gigantic statues can be quite dangerous... but also quite rewarding!
 
 ### syndaryl-pyramid-01.tml
 ### syndaryl-pyramid-02.tml
+
+## plains/
+### natural features
+* syndaryl-boulder-01.tml
+* syndaryl-boulder-02.tml
+* syndaryl-boulder-03.tml
+* syndaryl-tree-oak-01.tml
+* syndaryl-tree-oak-02.tml
+* syndaryl-tree-oak-03.tml
+These are just some natural features to spice up the world generation. I particularly like big trees.
+They can spawn in a variety of biomes, not just plains.
+
+### syndaryl-burrow.tml
+This is a variation/fixed version of the default burrow. It will only spawn in plains or hills type biomes, the interior do
+
+### syndaryl-fairy-ring-01.tml
+Fairies can have treasure, but they can also be tricky little monsters.
+
+### Abandoned structures
+* syndaryl-furnace-01.tml
+* syndaryl-furnace-02.tml
+* syndaryl-furnace-03.tml
+* syndaryl-mineshaft-01.tml
+* syndaryl-mineshaft-02-decayed.tml
+* syndaryl-mineshaft-large-01-modded.tml
+* syndaryl-mineshaft-large-01.tml
+* syndaryl-small-farm-03.tml
+* syndaryl-small-farm-04.tml
+* syndaryl-small-hut-01.tml
+* syndaryl-small-hut-02.tml
+* syndaryl-small-hut-03.tml
+* syndaryl-tiny-hut-01.tml
+
+Little structures, abandoned fields, apparently people used to live outside the villages here.

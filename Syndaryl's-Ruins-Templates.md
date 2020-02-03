@@ -9,21 +9,24 @@ This is a variation on the default pirate ship. I have fixed the trap, it comes 
 ### syndaryl-raft-dynamic.tml
 This is a catamaran-style raft with a sail and (usually) a chest. The chest might have some supplies. It can spawn in any ocean or riverine style environment, and can be found run-aground.
 ## desert\
-### syndaryl-desert-house-01-red.tml
-### syndaryl-desert-house-01.tml
-### syndaryl-desert-house-02-red.tml
-### syndaryl-desert-house-02.tml
+### abandoned homes
+* syndaryl-desert-house-01-red.tml
+* syndaryl-desert-house-01.tml
+* syndaryl-desert-house-02-red.tml
+* syndaryl-desert-house-02.tml
 These houses come in yellow and red sandstone, and usually have some sort of crafting block and some supplies.
 
-### syndaryl-desert-throne-01.tml
-### syndaryl-desert-throne-02.tml
-### syndaryl-desert-throne-03.tml
+### Statues
+* syndaryl-desert-throne-01.tml
+* syndaryl-desert-throne-02.tml
+* syndaryl-desert-throne-03.tml
+
 These gigantic statues can be quite dangerous... but also quite rewarding!
 
-### syndaryl-little-pyramid-01.tml
-
-### syndaryl-pyramid-01.tml
-### syndaryl-pyramid-02.tml
+### Pyramids
+* syndaryl-little-pyramid-01.tml
+* syndaryl-pyramid-01.tml
+* syndaryl-pyramid-02.tml
 
 ## plains/
 ### natural features
@@ -33,6 +36,7 @@ These gigantic statues can be quite dangerous... but also quite rewarding!
 * syndaryl-tree-oak-01.tml
 * syndaryl-tree-oak-02.tml
 * syndaryl-tree-oak-03.tml
+
 These are just some natural features to spice up the world generation. I particularly like big trees.
 They can spawn in a variety of biomes, not just plains.
 
